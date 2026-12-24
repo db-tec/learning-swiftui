@@ -163,8 +163,8 @@ def imprimir(corpo, destino, titulo):
         finally:
             try:
                 os.killpg(chrome.pid, signal.SIGTERM)
-            except ProcessLookupError:
-                pass
+            except (ProcessLookupError, PermissionError):
+                pass  # o Chrome já tinha fechado (no macOS, isso pode aparecer como PermissionError)
             chrome.wait()
     return destino
 
