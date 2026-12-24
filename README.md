@@ -137,3 +137,7 @@ Palavras desconhecidas? Veja o [glossário](GLOSSARIO.md).
 ## Sobre este material
 
 Os exemplos foram compilados com Xcode 27.3 e Swift 6.4, para iOS 18 ou mais novo. As telas são capturas reais do simulador. Se mudar um exemplo, veja em [ferramentas](ferramentas/LEIA-ME.md) como atualizar as aulas e os PDFs.
+
+## Licença
+
+Este curso está sob a [licença MIT](LICENSE). Você pode usar, copiar, modificar e compartilhar os textos, as imagens e os códigos, inclusive em projetos comerciais. Só precisa manter o aviso de autoria e o texto da licença. O material é oferecido sem garantia.
