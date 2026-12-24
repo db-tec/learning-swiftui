@@ -1,0 +1,2 @@
+Total: R$ 46.0
+Comidas: ["Arroz", "Feijão"]

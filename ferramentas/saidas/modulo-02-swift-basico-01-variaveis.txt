@@ -1,0 +1,4 @@
+Olá, Ana!
+Idade: 30, altura: 1.68
+Está estudando? true
+Tipo de idade: Int

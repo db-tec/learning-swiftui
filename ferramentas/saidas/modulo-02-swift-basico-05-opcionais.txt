@@ -1,0 +1,4 @@
+Apelido: sem apelido
+Achei: Bia
+42
+'abc' não é um número

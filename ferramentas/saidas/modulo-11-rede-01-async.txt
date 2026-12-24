@@ -1,0 +1,2 @@
+Pronto: café e pão
+Uma tarefa por vez foi mais lento? true

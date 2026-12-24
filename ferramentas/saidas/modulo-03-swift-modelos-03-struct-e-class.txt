@@ -1,0 +1,2 @@
+struct -> a: 0, b: 10
+class  -> c: 10, d: 10

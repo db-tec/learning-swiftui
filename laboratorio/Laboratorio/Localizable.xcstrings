@@ -1,0 +1,8 @@
+{
+  "sourceLanguage" : "pt-BR",
+  "strings" : {
+    "Bem-vindo" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Welcome" } } } },
+    "Escolha um produto" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Choose a product" } } } }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,2 @@
+Quadrado: 9.0
+Retângulo: 10.0

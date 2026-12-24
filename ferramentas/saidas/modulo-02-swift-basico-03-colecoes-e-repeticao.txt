@@ -1,0 +1,11 @@
+Primeira: maçã
+Total: 4
+- maçã
+- banana
+- uva
+- manga
+Café custa R$ 5.0
+Números diferentes: 3
+Volta 1
+Volta 2
+Volta 3

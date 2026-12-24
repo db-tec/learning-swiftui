@@ -1,0 +1,6 @@
+8
+Baratos: [30.0, 12.5, 7.0]
+Ordenados com desconto: [6.3, 11.25, 27.0]
+Total: 44.55
+Oi!
+Oi!
